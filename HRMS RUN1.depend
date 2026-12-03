@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1795670624 source:d:\qbits1\documents\c\hrms run1\admin.c
+	"hrms.h"
+
+1795670459 d:\qbits1\documents\c\hrms run1\hrms.h
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	<conio.h>
+
+1795670822 source:d:\qbits1\documents\c\hrms run1\auditor.c
+	"hrms.h"
+
+1795671401 source:d:\qbits1\documents\c\hrms run1\auth.c
+	"hrms.h"
+
+1795670589 source:d:\qbits1\documents\c\hrms run1\main.c
+	"hrms.h"
+
+1796277638 source:d:\qbits1\documents\c\hrms run1\manager.c
+	"hrms.h"
+
+1795670713 source:d:\qbits1\documents\c\hrms run1\receptionist.c
+	"hrms.h"
+
+1795670496 source:d:\qbits1\documents\c\hrms run1\utils.c
+	"hrms.h"
+

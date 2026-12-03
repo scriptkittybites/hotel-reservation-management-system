@@ -1,0 +1,6 @@
+Role,Email,PasswordHash,Question,Answer
+2,manager1@diu.edu.bd,b9ecc4c4,food,pizza
+2,manager2@diu.edu.bd,b04cfe34,pet,cat
+3,recep1@diu.edu.bd,0b23b4c7,food,pizza
+4,audit1@diu.edu.bd,13ec910f,food,pizza
+2,123@diu.edu.bd,2f568a82,who?,me

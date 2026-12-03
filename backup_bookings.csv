@@ -1,0 +1,3 @@
+BookingID,RoomNo,GuestName,Phone,Nights,TotalBill,Status
+1001,101,KAbir,01799999999,1,1035.00,3
+1002,101,Galib,01666666666,2,2070.00,3
